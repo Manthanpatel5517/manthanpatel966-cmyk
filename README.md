@@ -59,9 +59,8 @@ Here are some of my projects:
 
 ## 🔗 Connect With Me
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_USERNAME
-- 🌐 Portfolio: https://your-portfolio-link.com
+- 📧 Email:
+- 💼 LinkedIn:
 
 ---
 
