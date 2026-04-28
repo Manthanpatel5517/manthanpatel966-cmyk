@@ -53,7 +53,7 @@ Here are some of my projects:
 
 ## 📈 GitHub Stats
 
-![Manthan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manthanpatel5517&show_icons=true&theme=radical)
 
 ---
 
